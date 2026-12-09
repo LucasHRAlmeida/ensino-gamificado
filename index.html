@@ -85,6 +85,12 @@
             transform: translateY(-1px);
             box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
         }
+        .header-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+        .header-actions .prosa-link { margin-top: 0; }
+        .prosa-link--hub { background: var(--primary); }
+        .prosa-link--hub:hover { background: #062a47; }
+        .prosa-link--external { background: var(--light-bg); color: var(--primary); border: 1px solid var(--border-color); }
+        .prosa-link--external:hover { background: var(--primary); color: white; border-color: var(--primary); }
 
         .import-section,
         .quiz-section,
@@ -548,7 +554,11 @@
             <div class="subtitle">Ciência e tecnologia a serviço do cuidado</div>
             <div class="author">Dr Lucas HR - médico (FMRP-USP / Turma 64)</div>
             <div class="author">Biologia do Câncer - Vias de Sinalização Oncológica</div>
-            <a class="prosa-link" href="prosa-diagramas.html">📖 Versão em prosa + diagramas didáticos →</a>
+            <nav class="header-actions" aria-label="Navegação do módulo e ecossistema VIA">
+                <a class="prosa-link prosa-link--hub" href="https://iniciativa-via.com/via-hub/">← Hub VIA</a>
+                <a class="prosa-link" href="prosa-diagramas.html">📖 Versão em prosa + diagramas didáticos →</a>
+                <a class="prosa-link prosa-link--external" href="https://github.com/LucasHRAlmeida/via-hub" target="_blank" rel="noopener noreferrer">Repositório via-hub ↗</a>
+            </nav>
         </header>
 
         <div class="import-section" id="importSection">
